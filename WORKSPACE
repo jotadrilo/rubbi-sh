@@ -11,10 +11,10 @@ http_archive(
 
 http_archive(
     name = "bazel_gazelle",
-    sha256 = "448e37e0dbf61d6fa8f00aaa12d191745e14f07c31cabfa731f0c8e8a4f41b97",
+    sha256 = "2f3768d1c257ee6802680397ffadd3d84bb7f0ee3a5944b9a810181ba76e52df",
     urls = [
-        "https://mirror.bazel.build/github.com/bazelbuild/bazel-gazelle/releases/download/v0.28.0/bazel-gazelle-v0.28.0.tar.gz",
-        "https://github.com/bazelbuild/bazel-gazelle/releases/download/v0.28.0/bazel-gazelle-v0.28.0.tar.gz",
+        "https://mirror.bazel.build/github.com/bazelbuild/bazel-gazelle/releases/download/v0.55.0/bazel-gazelle-v0.55.0.tar.gz",
+        "https://github.com/bazelbuild/bazel-gazelle/releases/download/v0.55.0/bazel-gazelle-v0.55.0.tar.gz",
     ],
 )
 
